@@ -2,13 +2,13 @@
 
 A machine learning project to predict house prices based on property features like area, number of rooms, location, and age. This project was completed as part of a data analytics internship and demonstrates a full ML pipeline: data exploration, cleaning, modeling, evaluation, visualization, and business insights.
 
----
+
 
 ## 🎯 Problem Statement
 
 Real estate buyers and sellers often rely on guesswork or outdated comparisons to estimate a property’s fair value. This project builds a regression model that predicts house prices based on property features and identifies which features most strongly influence price.
 
----
+
 
 ## 📊 Dataset
 
@@ -20,7 +20,7 @@ Real estate buyers and sellers often rely on guesswork or outdated comparisons t
   - Categorical: `furnishingstatus` (furnished, semi-furnished, unfurnished)  
 - **Target**: `price`
 
----
+
 
 ## 🛠️ Tools & Technologies
 
@@ -31,7 +31,7 @@ Real estate buyers and sellers often rely on guesswork or outdated comparisons t
   - `scikit-learn` – Linear Regression, Random Forest, train-test split, metrics  
   - `matplotlib`, `seaborn` – Visualization (histogram, heatmap, scatter plots)
 
----
+
 
 ## 🧠 Models Used
 
@@ -49,7 +49,7 @@ Two regression models were trained and compared:
 
 **Conclusion**: Linear Regression outperforms Random Forest on this dataset.
 
----
+
 
 ## 🔑 Key Insights
 
@@ -65,7 +65,7 @@ Two regression models were trained and compared:
   - Mostly linear relationship between features and price.
   - Small dataset (545 samples) → Random Forest may overfit.
 
----
+
 
 ## 💡 Recommendation for Real Estate Business
 
@@ -75,7 +75,7 @@ Two regression models were trained and compared:
 - Focus on features with highest impact:
   - Prioritize **area** and **bathrooms** in marketing and renovation decisions to maximize property value.
 
----
+
 
 ## 📁 Project Structure
 
@@ -89,9 +89,8 @@ HousePricePrediction_[YourName]/
        ├─ correlation_heatmap.png
        ├─ price_vs_area_regression.png
        └─ feature_importance_rf.png (optional)
-```
 
----
+
 
 ## 🧪 How to Run
 
@@ -100,7 +99,7 @@ HousePricePrediction_[YourName]/
 
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn
-```
+`''
 
 3. Open the notebook:
 
@@ -110,4 +109,3 @@ jupyter notebook analysis.ipynb
 
 4. Run all cells to explore the full pipeline from data loading to insights.
 
----
